@@ -3,7 +3,7 @@
 // ==========================================================
 
 // Google Apps Script Web App URL for Google Sheets
-let GOOGLE_SHEET_APP_URL = "https://script.google.com/macros/s/AKfycbxj46P7RdcTqJaQggve1PWT7BSbtf8le4dPQupJfaRhzQjLtwnN5F6BphQSpZ6XE0T85/exec";
+let GOOGLE_SHEET_APP_URL = "https://script.google.com/macros/s/AKfycbx7hQvyc72rldxMqBgREkzvDSGS-kvDT_an8y2zWurEhORchZZ1k1-21mikESiNvw9I/exec";
 
 // Current Selected Package State
 let currentPackState = {
